@@ -18,7 +18,7 @@
 | Project | What it is | My role |
 |---|---|---|
 | **[Starkstores](https://starkstores.com.ng)** | A product-listing marketplace for university students, adding an **AI request matcher** that connects what buyers ask for with what sellers list | Co-founder & Lead Developer: frontend, product direction, Next.js migration |
-| **[QuizMe](https://quizmenow.vercel.app)** | A study and quiz platform for students, being rebuilt from a side project into a full product, starting with my own school | Solo builder |
+| **[QuizMe](https://quizmenow.vercel.app)** | A study and quiz platform for students, being rebuilt from a side project into a full product, starting with my own school | Team Developer |
 | **SEES Games Hub** | Live scores and fantasy football for the SEES Games | Team developer |
 | **Tracko** 🏆 | Helps informal traders track sales and who owes what, built on the bmoni fintech API | Team developer |
 
