@@ -21,7 +21,7 @@
 | **Konvoy** 🏆 | Ride booking for NYSC corps members, with verified operators, seat booking and live trip sharing | Team developer | [Live](https://konvoyapp.vercel.app) · [Code](https://github.com/aderogbasamuel/konvoy-innovateX-2026) |
 | **Tracko** 🏆 | Helps informal traders track sales and who owes what, built on the bmoni fintech API | Team developer | [Live](https://tracko-live.vercel.app) · [Code](https://github.com/aderogbasamuel/tracko) |
 | **QuizMe** | Turns past questions and course notes into practice quizzes, starting with students at my own school | Team developer | [Live](https://quizmenow.vercel.app) · [Code](https://github.com/aderogbasamuel/quiz-app) |
-| **SEES Games Hub** | Live scores and fantasy football for the SEES Games | Team developer | In progress |
+| **SEES Games Hub** | Live scores and fantasy football for the SEES Games | Team developer | [Live](https://quizmenow.vercel.app |
 
 **Also built:** [NextStep](https://github.com/aderogbasamuel/nextstep), an AI tool that shows which opportunities you qualify for and what to do next.
 
@@ -34,9 +34,9 @@
 
 ## 💼 Experience
 
-- **Motoka**: Frontend Intern, supporting the development team at a Nigerian vehicle-documents startup
+- **Motoka**: Frontend Intern, supporting the development team at a Nigerian vehicle-documents startup [Live](https://motoka.ng)
 - **TechEd**: Web Development Instructor, teaching HTML, CSS and JavaScript
-
+- **Activate X**: Web Development Instructor
 ## 🛠 Tech Stack
 
 <p>
